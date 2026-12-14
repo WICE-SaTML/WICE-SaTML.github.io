@@ -152,7 +152,7 @@ All deadlines are 11:59 PM AoE (Anywhere on Earth).
 
 | Milestone | Date |
 |---|---|
-| Paper submission | December 18, 2026 |
+| Paper submission | January 03, 2027 |
 | Acceptance notification | January 31, 2027 |
 | Camera-ready (for proceedings) | March 31, 2027 |
 | **Workshop** | **May 3, 2027** |
