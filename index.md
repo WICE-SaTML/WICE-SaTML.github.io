@@ -140,7 +140,7 @@ Papers must be submitted through OpenReview:
 - New profiles created **without** an institutional email will go through a moderation process.
 - New profiles created **with** an institutional email will be activated automatically.
 
-We encourage authors to create or update their OpenReview profiles well before the submission deadline (December 18).
+We encourage authors to create or update their OpenReview profiles well before the submission deadline (January 03, 2027).
 
 ### Policies
 
