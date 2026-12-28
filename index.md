@@ -127,7 +127,7 @@ Reviewing is double-blind; each paper will receive at least two reviews.
 
 Accepted papers will be presented at the workshop and published in the **workshop proceedings alongside the IEEE SaTML 2027 conference proceedings**. In addition, **authors of all submissions will be invited to submit extended versions to an associated journal special issue, subject to the journal's independent peer review. More info at the bottom of this page.**
 
-**At least one author of each accepted paper must register and present the paper in person at the workshop**
+**At least one author of each accepted paper must complete a Full registration by the camera-ready deadline and present the paper in person at the workshop**
 
 ## Submission Site
 
@@ -154,7 +154,7 @@ All deadlines are 11:59 PM AoE (Anywhere on Earth).
 |---|---|
 | Paper submission | January 03, 2027 |
 | Acceptance notification | January 31, 2027 |
-| Camera-ready (for proceedings) | March 31, 2027 |
+| Camera-ready (for proceedings) | March 19, 2027 |
 | **Workshop** | **May 3, 2027** |
 
 ---
